@@ -50,10 +50,11 @@ F19 considers the one-dimensional ring, F20 considers the two-dimensional torus,
 
 ### F22: Maximum Independent Vertex Set
 Given a graph <img src="http://chart.googleapis.com/chart?cht=tx&chl=$G=([n],E)$" style="border:none;">
-, an independent vertex set is a subset of vertices where no two vertices are linked by an edge. A maximum independent vertex set (MIVS) is defined as an independent subset Given a graph <img src="http://chart.googleapis.com/chart?cht=tx&chl=$V^{\prime} \subset [n]$" style="border:none;"> having largest possible size. \\
-%Considering a vertex set <img src="http://chart.googleapis.com/chart?cht=tx&chl=$V=\left\{1,\ldots,n\right\}$" style="border:none;"> and a Boolean adjacency matrix <img src="http://chart.googleapis.com/chart?cht=tx&chl=$(e_{ij})$" style="border:none;">, the problem may be formulated using n binary variables <img src="http://chart.googleapis.com/chart?cht=tx&chl=${x_i} \in \{0,1\}$" style="border:none;"> as:
+, an independent vertex set is a subset of vertices where no two vertices are linked by an edge. A maximum independent vertex set (MIVS) is defined as an independent subset Given a graph <img src="http://chart.googleapis.com/chart?cht=tx&chl=$V^{\prime} \subset [n]$" style="border:none;"> having largest possible size.
 
-<img src="http://chart.googleapis.com/chart?cht=tx&chl=$[MIVS:] \sum_i x_i \; \\ \textrm{s.t.} \; \sum_{i < j} x_i x_j e_{ij} = 0~$" style="border:none;">.
+<img src="http://chart.googleapis.com/chart?cht=tx&chl=$[MIVS:] \sum_i x_i \; \quad \quad \textrm{s.t.} \; \sum_{i < j} x_i x_j e_{ij} = 0~$" style="border:none;">.
 
 ### F23: N-Queens Problem
 The N-queens problem (NQP) is defined as the task to place N queens on an <img src="http://chart.googleapis.com/chart?cht=tx&chl=${N}\times{N}$" style="border:none;"> chessboard in such a way that they cannot attack each other.
+
+Selection of upper problems is suggested in the paper https://doi.org/10.1145/3319619.3326810 .

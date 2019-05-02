@@ -19,20 +19,20 @@ The W-model comprises 4 basic transformations, each coming with different instan
     - <img src="http://chart.googleapis.com/chart?cht=tx&chl=$r_3:[0..s] \to [0..s]$" style="border:none;"> with <img src="http://chart.googleapis.com/chart?cht=tx&chl=$r_3(s)=s$" style="border:none;"> and <img src="http://chart.googleapis.com/chart?cht=tx&chl=$r_3(s-5j+k)=s-5j+(4-k)$" style="border:none;"> for all <img src="http://chart.googleapis.com/chart?cht=tx&chl=$j \in {[s/5]}$" style="border:none;"> and <img src="http://chart.googleapis.com/chart?cht=tx&chl=$k {\in} [0..4]$" style="border:none;"> and <img src="http://chart.googleapis.com/chart?cht=tx&chl=$r_3(k)=s - (5\lfloor {s/5} \rfloor  - 1 )-  k$" style="border:none;"> for <img src="http://chart.googleapis.com/chart?cht=tx&chl=$k \in [0..s - 5\lfloor {s/5} \rfloor -1]$" style="border:none;">. With this function the problems become quite deceptive, since the distance between two local optima implies a difference of <img src="http://chart.googleapis.com/chart?cht=tx&chl=$5$" style="border:none;">  in the function values. 
 
 F4-F17 present superpositions of individual W-model transformations to the OneMax (F1) and the LeadingOnes (F2) problem. Precisely, F4-F17 are
-* F4: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$OneMax + W([n/2],1,1,id)$" style="border:none;">
-* F5: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$OneMax + W([0.9n],1,1,id)$" style="border:none;">
-* F6: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$OneMax + W([n],\mu=3,1,id)$" style="border:none;">
-* F7: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$OneMax + W([n],1,\nu=4,id)$" style="border:none;">
-* F8: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$OneMax + W([n],1,1,r_1)$" style="border:none;">
-* F9: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$OneMax + W([n],1,1,r_2)$" style="border:none;">
-* F10: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$OneMax + W([n],1,1,r_3)$" style="border:none;">
-* F11: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$LeadingOnes + W([n/2],1,1,id)$" style="border:none;">
-* F12: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$LeadingOnes + W(0.9n,1,1,id)$" style="border:none;">
-* F13: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$LeadingOnes + W([n],\mu=3,1,id)$" style="border:none;">
-* F14: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$LeadingOnes + W([n],1,\nu=4,id)$" style="border:none;">
-* F15: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$LeadingOnes + W([n],1,1,r_1)$" style="border:none;">
-* F16: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$LeadingOnes + W([n],1,1,r_2)$" style="border:none;">
-* F17: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$LeadingOnes + W([n],1,1,r_3)$" style="border:none;">
+* F4: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$\text{OneMax} %2B W([n/2],1,1,id)$" style="border:none;">
+* F5: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$\text{OneMax} %2B W([0.9n],1,1,id)$" style="border:none;">
+* F6: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$\text{OneMax} %2B W([n],\mu=3,1,id)$" style="border:none;">
+* F7: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$\text{OneMax} %2B W([n],1,\nu=4,id)$" style="border:none;">
+* F8: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$\text{OneMax} %2B W([n],1,1,r_1)$" style="border:none;">
+* F9: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$\text{OneMax} %2B W([n],1,1,r_2)$" style="border:none;">
+* F10: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$\text{OneMax} %2B W([n],1,1,r_3)$" style="border:none;">
+* F11: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$\text{LeadingOnes} %2B W([n/2],1,1,id)$" style="border:none;">
+* F12: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$\text{LeadingOnes} %2B W(0.9n,1,1,id)$" style="border:none;">
+* F13: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$\text{LeadingOnes} %2B W([n],\mu=3,1,id)$" style="border:none;">
+* F14: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$\text{LeadingOnes} %2B W([n],1,\nu=4,id)$" style="border:none;">
+* F15: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$\text{LeadingOnes} %2B W([n],1,1,r_1)$" style="border:none;">
+* F16: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$\text{LeadingOnes} %2B W([n],1,1,r_2)$" style="border:none;">
+* F17: <img src="http://chart.googleapis.com/chart?cht=tx&chl=$\text{LeadingOnes} %2B W([n],1,1,r_3)$" style="border:none;">
 
 ### F18: Low Autocorrelation Binary Sequences (LABS)
 The Low Autocorrelation Binary Sequences (LABS) problem poses a non-linear objective function over a binary sequence space, with the goal to maximize the reciprocal of the sequence's autocorrelation:

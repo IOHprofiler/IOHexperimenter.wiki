@@ -8,3 +8,4 @@
 
 # Problems introduction
 * [Problems Definition](https://github.com/IOHprofiler/IOHexperimenter/wiki/Problems)
+* [Transformation Methods](https://github.com/IOHprofiler/IOHexperimenter/wiki/Transformation)

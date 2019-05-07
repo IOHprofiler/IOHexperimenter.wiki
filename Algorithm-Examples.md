@@ -1,4 +1,4 @@
-Several examples of implementing your algorithms by IOHexperimenter are introduced in this page.
+This page introduces two examples of implementing algorithms by C and Python.
 
 ## (1+1) Evolutionary algorithm by C
 IOHexperimenter provides an example interface in [user_algorithm.c](https://github.com/IOHprofiler/IOHexperimenter/blob/master/code-experiments/build/c/user_algorithm.c), Users can implement their own algorithms by replacing content in the file. There are values of three variables to be modified by users in the file. `BUDGET_MULTIPLIER` is about the maximal budget for each run of experiments, which is equal to `dimension * BUDGET_MULTIPLIER`， and `INDEPENDENT_RESTARTS` is the number of independent runs for each problem. For example,
